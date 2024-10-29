@@ -1,0 +1,1 @@
+[Welcome to the alatka-rule wiki!](https://gitee.com/asuka2001/alatka-rule/wikis/)
