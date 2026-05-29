@@ -25,6 +25,8 @@
 | alatka-rule-admin               | 后台管理模块                                             |
 | alatka-rule-example             | alatka-rule-admin & alatka-rule-spring-boot-starter 示例|
 
+### [ :point_right: 访问wiki查看更多教程](https://gitee.com/asuka2001/alatka-rule/wikis)
+
 ### 感谢支持
 
 如果觉得好用，欢迎推荐给身边同事同学朋友；也欢迎各位的issues和star，问题会及时回复，再次感谢大家的支持！
